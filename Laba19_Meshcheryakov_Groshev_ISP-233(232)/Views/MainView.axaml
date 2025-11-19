@@ -1,0 +1,44 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:Laba19_Meshcheryakov_Groshev_ISP_233_232_.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Laba19_Meshcheryakov_Groshev_ISP_233_232_.Views.MainView"
+             x:DataType="vm:MainViewModel">
+  <Design.DataContext>
+    <!-- This only sets the DataContext for the previewer in an IDE,
+         to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
+    <vm:MainViewModel />
+  </Design.DataContext>
+<StackPanel>
+    <Border CornerRadius="10"
+    Background="LightBlue"
+    Margin="5">
+
+    <TextBlock Text ="Temperature Converter"
+               HorizontalAlignment="Center"
+               FontSize="30"
+               Margin="5">
+    </TextBlock>
+</Border>
+    
+
+    <Grid RowDefinitions="Auto, Auto, Auto"
+          ColumnDefinitions="120,100"
+          ShowGridLines="True"
+          Margin="5">
+    <Label Grid.Column="0" Grid.Row ="0" Margin="10">
+        Celsius</Label>
+        <TextBox Name="Celsius" Grid.Row="0" Grid.Column="1" Margin="0 5" Text ="0"></TextBox>
+         <Label Grid.Column="0" Grid.Row ="1" Margin="10">
+        Fahrenheit</Label>
+        <TextBox Name="Fahrenheit" Grid.Row="1" Grid.Column="1" Margin="0 5" Text="0" >
+        </TextBox>
+        <Button Grid.Row="2" Click="Button_OnClick"  Grid.Column="1">Calculate</Button>
+    </Grid>
+
+  
+    </StackPanel>
+</UserControl>
+
